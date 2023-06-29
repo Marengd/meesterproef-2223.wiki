@@ -15,7 +15,7 @@ Op basis van deze ontdekking ben ik begonnen met het ontwerpen van de schermen d
 
 ###### 'Reactie ontvangen op onze debriefing'.
 ### 'Reactie ontvangen op onze debriefing'.
-Nadat iedereen zijn onderdeel voor de debriefing had aangeleverd, heb ik deze samengevoegd, waar nodig aangepast, en ervoor gezorgd dat deze debriefing in een netjes verzorgd document bij onze opdrachtgever terechtkwam. Zij heeft vandaag de debriefing doorgenomen en haar goedkeuring gegeven.
+Nadat iedereen zijn onderdeel voor de debriefing had aangeleverd, heb ik deze samengevoegd, waar nodig aangepast, en ervoor gezorgd dat deze debriefing in een net verzorgd document bij onze opdrachtgever terechtkwam. Zij heeft vandaag de debriefing doorgenomen en haar goedkeuring gegeven.
 
 <br>
 
