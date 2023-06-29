@@ -35,6 +35,8 @@ Hoewel we twee teams vormen die aan dezelfde opdracht werken, ontstond er een di
 
 Dit gold onder andere voor de debriefing die naar de opdrachtgever moet worden verzonden. Naar mijn mening zijn we "volwassen" genoeg om zelf deze beslissing te nemen, dus we hebben besloten om als gezamenlijk team dat voor dezelfde opdrachtgever werkt, één debriefing op te sturen.
 
+<br>
+
 Daarnaast zijn de volgende afspraken gemaakt.
 
 <br>
@@ -63,6 +65,51 @@ Ieder teamlid levert een individuele productbiografie op.
 ###### 'Afspraak debriefing'.
 ### 'Afspraak debriefing'.
 Voor de debriefing hebben we de acht hoofdstukken verdeeld over de acht teamleden, wat heeft geleid tot de volgende rolverdeling.
+
+<br>
+
+Danian, Dave, Max, Menno, Mitchel, Russel, Stefan, Ymaro.
+
+
+Danian
+###### Contactgegevens
+Dave
+###### Contactgegevens
+Max
+###### Contactgegevens
+Menno
+###### Contactgegevens
+Mitchel
+###### Contactgegevens
+Russel
+###### Contactgegevens
+Stefan
+###### Contactgegevens
+Ymaro
+###### Contactgegevens
+
+
+
+
+
+
+Menno, contactgegevens.
+
+Stefan, opdrachtomschrijving.
+
+Aanleiding, Dave.
+
+
+Doelstelling Danian
+
+Oplevering Russel
+
+Randvoorwaarden Mitchel
+
+Gebruikers van het eindresultaat Max
+
+Relatie met andere projecten Ymaro.
+
 
 <br>
 <br>
