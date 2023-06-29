@@ -2,7 +2,9 @@
 
 ###### 'Voorstel om de eerstvolgende ontmoeting te verzetten'.
 ### 'Voorstel om de eerstvolgende ontmoeting te verzetten'.
-Vandaag ben ik gestart met een voorstel, rekening houdend met mijn teamgenoten. We hebben ons werk vorige week donderdag namelijk gepresenteerd aan onze opdrachtgever Mariska, en volgens de planning zouden we komende donderdag weer een presentatiemoment met haar hebben. Het leek me een goed idee om haar niet weer naar de vierde etage van het Theo Thijssenhuis te laten reizen voor een presentatiemoment dat niet veel zal verschillen van de vorige, gezien de korte tijd ertussen. Mijn voorstel is om door te werken tot vrijdag en haar dan de prototypes per mail te sturen. Op die manier kan ze deze op haar eigen gemak testen, van feedback voorzien en die feedback meenemen naar het eerstvolgende presentatiemoment dat daarna plaatsvindt.
+Vandaag ben ik gestart met een voorstel, rekening houdend met mijn teamgenoten. We hebben ons werk vorige week donderdag namelijk gepresenteerd aan onze opdrachtgever Mariska, en volgens de planning zouden we komende donderdag weer een presentatiemoment met haar hebben. Het leek me een goed idee om haar niet weer naar de vierde etage van het Theo Thijssenhuis te laten reizen voor een presentatiemoment dat niet veel zal verschillen van de vorige, gezien de korte tijd ertussen. Mijn voorstel is om door te werken tot vrijdag en haar dan de prototypes per mail te sturen. 
+
+Op die manier kan ze deze op haar eigen gemak testen, van feedback voorzien en die feedback meenemen naar het eerstvolgende presentatiemoment dat daarna plaatsvindt.
 
 <br>
 
