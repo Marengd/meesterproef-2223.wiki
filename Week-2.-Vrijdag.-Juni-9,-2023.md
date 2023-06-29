@@ -1,1 +1,1 @@
-Lol
+Bespreking met Team.
