@@ -1,16 +1,16 @@
 ## Week 1
-[Maandag, Mei 29](...) <br>
-[Dinsdag, Mei 30](...) <br>
-[Woensdag, Mei 31](...) <br>
-[Donderdag, Juni 1](...) <br>
-[Vrijdag, Juni 2](...) <br>
+[Maandag &nbsp;&nbsp;&nbsp; Mei 29, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp;&nbsp; Mei 30, 2023](...) <br>
+[Woensdag &nbsp;&nbsp;&nbsp; Mei 31, 2023](...) <br>
+[Donderdag &nbsp;&nbsp;&nbsp; Juni 1](...) <br>
+[Vrijdag &nbsp;&nbsp;&nbsp; Juni 2](...) <br>
 
 ## Week 2
-[Maandag, Juni 5](...) <br>
-[Dinsdag, Juni 6](...) <br>
-[Woensdag, Juni 7](...) <br>
-[Donderdag, Juni 8](...) <br>
-[Vrijdag, Juni 9](...) <br>
+[Maandag — Juni 5](...) <br>
+[Dinsdag — Juni 6](...) <br>
+[Woensdag — Juni 7](...) <br>
+[Donderdag — Juni 8](...) <br>
+[Vrijdag — Juni 9](...) <br>
 
 ## Week 3
 [Maandag, Juni 12](...) <br>
