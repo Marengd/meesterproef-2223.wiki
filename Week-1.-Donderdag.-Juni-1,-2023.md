@@ -1,5 +1,3 @@
-### Week 1, Dinsdag 30 Mei, 2023.
-
 <br>
 
 
