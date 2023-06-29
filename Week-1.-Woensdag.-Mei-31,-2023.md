@@ -72,43 +72,41 @@ Danian, Dave, Max, Menno, Mitchel, Russel, Stefan, Ymaro.
 
 
 Danian
-###### Contactgegevens
+###### Doelstelling.
+
+<br>
+
 Dave
-###### Contactgegevens
+###### Aanleiding.
+<br>
+
 Max
-###### Contactgegevens
+###### Gebruikers.
+
+<br>
+
 Menno
-###### Contactgegevens
+###### Contactgegevens.
+
+<br>
+
 Mitchel
-###### Contactgegevens
+###### Randvoorwaarden.
+
+<br>
+
 Russel
-###### Contactgegevens
+###### Oplevering.
+
+<br>
+
 Stefan
-###### Contactgegevens
+###### Opdrachtomschrijving.
+
+<br>
+
 Ymaro
-###### Contactgegevens
-
-
-
-
-
-
-Menno, contactgegevens.
-
-Stefan, opdrachtomschrijving.
-
-Aanleiding, Dave.
-
-
-Doelstelling Danian
-
-Oplevering Russel
-
-Randvoorwaarden Mitchel
-
-Gebruikers van het eindresultaat Max
-
-Relatie met andere projecten Ymaro.
+###### Relatie met andere.
 
 
 <br>
