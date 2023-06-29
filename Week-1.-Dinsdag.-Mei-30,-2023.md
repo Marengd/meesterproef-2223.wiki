@@ -74,6 +74,8 @@ Ze toont veel enthousiasme over wat wij na vijf weken zullen opleveren. Haar ent
 
 Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 
+<br>
+
 <details>
 <summary> Projectdoelstellingen en Succescriteria. </summary>
 
