@@ -164,6 +164,8 @@ Er is ruimte voor het introduceren van een nieuwe huisstijl voor Plant Swap. Er 
 
 </details>
 
+<br>
+
 <details>
 <summary> Technische Vereisten en Integratie. </summary>
 
