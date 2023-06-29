@@ -7,7 +7,6 @@ Na een geslaagde tweede ontmoeting met onze opdrachtgever, kwamen we de volgende
 <br>
 
 <br>
-<br>
 
 ###### 'Gemaakte afspraak met het team.'.
 ### 'Gemaakte afspraak met het team.'.
