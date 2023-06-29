@@ -43,7 +43,13 @@ Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 
 ###### 'Na afloop van de briefing.'.
 ### 'Na afloop van de briefing.'.
-...
+Na afloop van de briefing nam ik per mail contact op met Mariska van Gunsing. Tijdens de meeting hadden we namelijk afgesproken dat ik nog een aantal bespreekpunten zou doorgeven. Een belangrijk punt om te bespreken is bijvoorbeeld dat zij op de vrijdagen en maandagen niet werkt. 
+
+Volgens het rooster van de 'meesterproef' zijn dit juist de dagen waarop we onze voortgang aan de opdrachtgever presenteren. Dit betekent dat we ons rooster zullen moeten aanpassen.
+
+<br>
+
+![...](https://placehold.co/1920x1080)
 
 <br>
 <br>
@@ -52,13 +58,3 @@ Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 
 
 
-
-
-
-
-
-( Mail contact, tussen mij en Mariska ).
-
-Langs bij Buurtcampus Oost, briefing.
-
-Na briefing Mariska nog een mailtje gestuurd met vragen.
