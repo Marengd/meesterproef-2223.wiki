@@ -22,13 +22,9 @@ Ter voorbereiding op de briefing en het eerste kennismakingsgesprek met onze opd
 
 ![...](https://placehold.co/1920x1080)
 
-
-Vervolgens stelde ik vragen op die we aan onze opdrachtgever kunnen stellen tijdens de briefing. Een goede voorbereiding is immers het halve werk. Het is belangrijk om zo veel mogelijk inzicht te krijgen in de probleemstelling en doelstelling van onze opdrachtgever, zodat we de opdracht zo goed mogelijk kunnen uitvoeren.
-
 <br>
 
-
-
+Vervolgens stelde ik vragen op die we aan onze opdrachtgever kunnen stellen tijdens de briefing. Een goede voorbereiding is immers het halve werk. Het is belangrijk om zo veel mogelijk inzicht te krijgen in de probleemstelling en doelstelling van onze opdrachtgever, zodat we de opdracht zo goed mogelijk kunnen uitvoeren.
 
 <br>
 <br>
@@ -44,6 +40,13 @@ Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 <br>
 <br>
 
+
+###### 'Na afloop van de briefing.'.
+### 'Na afloop van de briefing.'.
+...
+
+<br>
+<br>
 
 
 
