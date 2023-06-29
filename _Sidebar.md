@@ -1,34 +1,34 @@
 ## Week 1
-[Maandag &nbsp;&nbsp;&nbsp; Mei 29, 2023](...) <br>
-[Dinsdag &nbsp;&nbsp;&nbsp; Mei 30, 2023](...) <br>
-[Woensdag &nbsp;&nbsp;&nbsp; Mei 31, 2023](...) <br>
-[Donderdag &nbsp;&nbsp;&nbsp; Juni 1](...) <br>
-[Vrijdag &nbsp;&nbsp;&nbsp; Juni 2](...) <br>
+[Maandag &nbsp;&nbsp; Mei 29, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp; Mei 30, 2023](...) <br>
+[Woensdag &nbsp;&nbsp; Mei 31, 2023](...) <br>
+[Donderdag &nbsp;&nbsp; Juni 1, 2023](...) <br>
+[Vrijdag &nbsp;&nbsp; Juni 2, 2023](...) <br>
 
 ## Week 2
-[Maandag — Juni 5](...) <br>
-[Dinsdag — Juni 6](...) <br>
-[Woensdag — Juni 7](...) <br>
-[Donderdag — Juni 8](...) <br>
-[Vrijdag — Juni 9](...) <br>
+[Maandag &nbsp;&nbsp; Juni 5, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp; Juni 6, 2023](...) <br>
+[Woensdag &nbsp;&nbsp; Juni 7, 2023](...) <br>
+[Donderdag &nbsp;&nbsp; Juni 8, 2023](...) <br>
+[Vrijdag &nbsp;&nbsp; Juni 9, 2023](...) <br>
 
 ## Week 3
-[Maandag, Juni 12](...) <br>
-[Dinsdag, Juni 13](...) <br>
-[Woensdag, Juni 14](...) <br>
-[Donderdag, Juni 15](...) <br>
-[Vrijdag, Juni 16](...) <br>
+[Maandag &nbsp;&nbsp; Juni 12, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp; Juni 13, 2023](...) <br>
+[Woensdag &nbsp;&nbsp; Juni 14, 2023](...) <br>
+[Donderdag &nbsp;&nbsp; Juni 15, 2023](...) <br>
+[Vrijdag &nbsp;&nbsp; Juni 16, 2023](...) <br>
 
 ## Week 4
-[Maandag, Juni 19](...) <br>
-[Dinsdag, Juni 20](...) <br>
-[Woensdag, Juni 21](...) <br>
-[Donderdag, Juni 22](...) <br>
-[Vrijdag, Juni 23](...) <br>
+[Maandag &nbsp;&nbsp; Juni 19, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp; Juni 20, 2023](...) <br>
+[Woensdag &nbsp;&nbsp; Juni 21, 2023](...) <br>
+[Donderdag &nbsp;&nbsp; Juni 22, 2023](...) <br>
+[Vrijdag &nbsp;&nbsp; Juni 23, 2023](...) <br>
 
 ## Week 5
-[Maandag, Juni 26](...) <br>
-[Dinsdag, Juni 27](...) <br>
-[Woensdag, Juni 28](...) <br>
-[Donderdag, Juni 29](...) <br>
-[Vrijdag, Juni 30](...) <br>
+[Maandag &nbsp;&nbsp; Juni 26, 2023](...) <br>
+[Dinsdag &nbsp;&nbsp; Juni 27, 2023](...) <br>
+[Woensdag &nbsp;&nbsp; Juni 28, 2023](...) <br>
+[Donderdag &nbsp;&nbsp; Juni 29, 2023](...) <br>
+[Vrijdag &nbsp;&nbsp; Juni 30, 2023](...) <br>
