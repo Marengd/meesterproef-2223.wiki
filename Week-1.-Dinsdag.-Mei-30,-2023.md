@@ -74,6 +74,21 @@ Ze toont veel enthousiasme over wat wij na vijf weken zullen opleveren. Haar ent
 
 Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 
+<details>
+<summary> Projectdoelstellingen en Succescriteria. </summary>
+
+###### Vraag
+### Wat zijn de belangrijkste functies die je wilt zien in de Plant Identifier functie ? 
+
+###### Antwoord 1
+De Plant Identifier functionaliteit, moet in staat zijn om planten zo nauwkeurig mogelijk te identificeren.
+
+###### Antwoord 2
+De Plant Identifier functionaliteit, moet in staat zijn om na het identificeren van de plant, relevante informatie weer te geven, bijvoorbeeld de naam, lichtbehoeften, waterbehoeften, temperatuur behoeften, type bodem, tips.
+</details>
+
+</details>
+
 <br>
 <br>
 
