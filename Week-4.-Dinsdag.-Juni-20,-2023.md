@@ -39,16 +39,3 @@ Dit omvatte het overzicht van alle planten, de bijbehorende labels om visueel he
 
 ![...](https://placehold.co/1920x1080)
 
-
-
-
-
-
-
-
-BEGINT AAN FEEDBACK VAN SANNE, 
-
-GEWERKT AAN FILTER ONTWERP EN OVERZICHTS COMPONENT VOOR DAVE.
-NIEUWE HERO HEADER ONTWORPEN VOOR DEVELOPMENT.
-
-GEBELD MET TEAMPJE 10:00 tot 12:00
