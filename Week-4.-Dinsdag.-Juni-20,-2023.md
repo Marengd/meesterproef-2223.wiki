@@ -18,7 +18,7 @@ Dave is begonnen met het overzicht van alle planten in de collectie. Hij stelde 
 
 ###### 'Ontwerpen voor development'.
 
-#### 'Ontwerpen voor development'.
+### 'Ontwerpen voor development'.
 Daarom heb ik het aanpassen van het aanmeldformulier voor de planten uitgesteld en ben ik voor Dave begonnen met het ontwerpen van de volledige landingspagina. 
 
 Dit omvatte het overzicht van alle planten, de bijbehorende labels om visueel het filteren weer te geven, en hoe het filter zelf zou worden gevisualiseerd.
