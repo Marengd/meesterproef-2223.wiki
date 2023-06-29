@@ -20,15 +20,15 @@
 [Vrijdag &nbsp;&nbsp; Juni 16, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-3.-Vrijdag.-Juni-16,-2023) <br>
 
 ## Week 4
-[Maandag &nbsp;&nbsp; Juni 19, 2023](...) <br>
-[Dinsdag &nbsp;&nbsp; Juni 20, 2023](...) <br>
-[Woensdag &nbsp;&nbsp; Juni 21, 2023](...) <br>
-[Donderdag &nbsp;&nbsp; Juni 22, 2023](...) <br>
-[Vrijdag &nbsp;&nbsp; Juni 23, 2023](...) <br>
+[Maandag &nbsp;&nbsp; Juni 19, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-4.-Maandag.-Juni-19,-2023) <br>
+[Dinsdag &nbsp;&nbsp; Juni 20, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-4.-Dinsdag.-Juni-20,-2023) <br>
+[Woensdag &nbsp;&nbsp; Juni 21, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-4.-Woensdag.-Juni-21,-2023) <br>
+[Donderdag &nbsp;&nbsp; Juni 22, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-4.-Donderdag.-Juni-22,-2023) <br>
+[Vrijdag &nbsp;&nbsp; Juni 23, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-4.-Vrijdag.-Juni-23,-2023) <br>
 
 ## Week 5
-[Maandag &nbsp;&nbsp; Juni 26, 2023](...) <br>
-[Dinsdag &nbsp;&nbsp; Juni 27, 2023](...) <br>
-[Woensdag &nbsp;&nbsp; Juni 28, 2023](...) <br>
-[Donderdag &nbsp;&nbsp; Juni 29, 2023](...) <br>
-[Vrijdag &nbsp;&nbsp; Juni 30, 2023](...) <br>
+[Maandag &nbsp;&nbsp; Juni 26, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Maandag.-Juni-26,-2023) <br>
+[Dinsdag &nbsp;&nbsp; Juni 27, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Dinsdag.-Juni-27,-2023) <br>
+[Woensdag &nbsp;&nbsp; Juni 28, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Woensdag.-Juni-28,-2023) <br>
+[Donderdag &nbsp;&nbsp; Juni 29, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Donderdag.-Juni-29,-2023) <br>
+[Vrijdag &nbsp;&nbsp; Juni 30, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Vrijdag.-Juni-30,-2023) <br>
