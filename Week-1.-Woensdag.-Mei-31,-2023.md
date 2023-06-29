@@ -71,28 +71,36 @@ Voor de debriefing hebben we de acht hoofdstukken verdeeld over de acht teamlede
 Danian
 ###### Doelstelling.
 
+<br>
+
 Dave
 ###### Aanleiding.
+<br>
 
 Max
 ###### Gebruikers.
 
+<br>
 
 Menno
 ###### Contactgegevens.
 
+<br>
 
 Mitchel
 ###### Randvoorwaarden.
 
+<br>
 
 Russel
 ###### Oplevering.
 
+<br>
 
 Stefan
 ###### Opdrachtomschrijving.
 
+<br>
 
 Ymaro
 ###### Relatie met andere.
