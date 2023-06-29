@@ -1,9 +1,9 @@
 ## Week 1
-[Maandag &nbsp;&nbsp; Mei 29, 2023](...) <br>
-[Dinsdag &nbsp;&nbsp; Mei 30, 2023](...) <br>
-[Woensdag &nbsp;&nbsp; Mei 31, 2023](...) <br>
-[Donderdag &nbsp;&nbsp; Juni 1, 2023](...) <br>
-[Vrijdag &nbsp;&nbsp; Juni 2, 2023](...) <br>
+[Maandag &nbsp;&nbsp; Mei 29, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-1.-Maandag-Mei-29,-2023) <br>
+[Dinsdag &nbsp;&nbsp; Mei 30, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-1.-Dinsdag.-Mei-30,-2023) <br>
+[Woensdag &nbsp;&nbsp; Mei 31, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-1.-Woensdag.-Mei-31,-2023) <br>
+[Donderdag &nbsp;&nbsp; Juni 1, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-1.-Donderdag.-Juni-1,-2023) <br>
+[Vrijdag &nbsp;&nbsp; Juni 2, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-1.-Vrijdag.-Juni-2,-2023) <br>
 
 ## Week 2
 [Maandag &nbsp;&nbsp; Juni 5, 2023](...) <br>
