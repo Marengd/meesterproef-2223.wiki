@@ -35,7 +35,9 @@ Hoewel we twee teams vormen die aan dezelfde opdracht werken, ontstond er een di
 
 Dit gold onder andere voor de debriefing die naar de opdrachtgever moet worden verzonden. Naar mijn mening zijn we "volwassen" genoeg om zelf deze beslissing te nemen, dus we hebben besloten om als gezamenlijk team dat voor dezelfde opdrachtgever werkt, één debriefing op te sturen.
 
-Daarnaast zijn de volgende afspraken gemaakt:
+Daarnaast zijn de volgende afspraken gemaakt.
+
+<br>
 
 ###### Afspraak 1.
 Danian is de contactpersoon van het gezamenlijke team.
@@ -72,6 +74,9 @@ Voor de debriefing hebben we de acht hoofdstukken verdeeld over de acht teamlede
 ### 'Reactie op mail van Mariska van Gunsing'.
 De dag werd afgesloten met een mail van Mariska, waarin ze terugkwam op een aantal belangrijke punten die we hebben besproken tijdens onze eerste kennismaking.
 
+<br>
+
+![...](https://placehold.co/1920x1080)
 
 <br>
 <br>
