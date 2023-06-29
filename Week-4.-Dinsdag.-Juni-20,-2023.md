@@ -1,6 +1,6 @@
 ###### 'Na de design review van een interactie expert'.
 ### 'Na de design review van een interactie expert'.
-Na de 'design review' met Sanne 't Hooft, had ik ingepland om aan de slag te gaan met zijn feedback, door vanuit het ontwerp op zoek te gaan naar componenten waarmee het aanmeld formulier voor een plant, een ervaring op zich wordt, en niet aanvoelt alsof je als gebruiker bezig bent met jouw "belastingaangifte". 
+Na de 'design review' met Sanne 't Hooft, had ik gepland om aan de slag te gaan met zijn feedback. Het doel was om van het aanmeldformulier voor een plant een unieke ervaring te maken, die niet aanvoelt alsof de gebruiker bezig is met zijn "belastingaangifte".
 
 <br>
 <br>
@@ -8,15 +8,20 @@ Na de 'design review' met Sanne 't Hooft, had ik ingepland om aan de slag te gaa
 
 ###### 'Teambespreking'.
 ### 'Teambespreking'.
-Om tien uur hebben we tot twaalf uur een teambespreking gehouden, Stefan zelf was vanuit development begonnen aan het uitwerken van bijpassende velden voor bepaalde vragen, waardoor er niet op iedere plaats in het formulier een veld voor tekst komt te staan, maar de gebruiker bijvoorbeeld met druppels water, de waterbehoefte van de plant kan aangeven in het aanmeld formulier voor de plant. Dave is aan de slag gegaan met het overzicht van alle planten in de collectie, en legde de vraag bij mij neer of ervanuit het Design een ontwerp zou kunnen komen voor dit overzicht, en het filteren van dit overzicht. 
+We hielden van tien tot twaalf uur een teambespreking. Stefan was vanuit de ontwikkeling begonnen met het uitwerken van passende velden voor bepaalde vragen. Hierdoor komt er niet op elke plek in het formulier een tekstveld te staan, maar kan de gebruiker bijvoorbeeld met druppels water de waterbehoefte van de plant aangeven in het aanmeldformulier.
+
+Dave is begonnen met het overzicht van alle planten in de collectie. Hij stelde de vraag of er vanuit het ontwerp een concept kon komen voor dit overzicht en het filteren ervan.
 
 <br>
 <br>
 
 
 ###### 'Ontwerpen voor development'.
-###### 'Ontwerpen voor development'.
-Zodoende, heb ik het aanpassen van het aanmeld formulier voor de planten uitgesteld en ben ik voor Dave aan de slag gegaan met het ontwerpen van de volledige landings pagina, inclusief het overzicht van alle planten, de labels die hierbij horen, om visueel het filteren weer te geven en hoe de filter zelf gevisualiseerd zou worden. 
+
+#### 'Ontwerpen voor development'.
+Daarom heb ik het aanpassen van het aanmeldformulier voor de planten uitgesteld en ben ik voor Dave begonnen met het ontwerpen van de volledige landingspagina. 
+
+Dit omvatte het overzicht van alle planten, de bijbehorende labels om visueel het filteren weer te geven, en hoe het filter zelf zou worden gevisualiseerd.
 
 <br>
 
