@@ -79,6 +79,8 @@ Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
 <details>
 <summary> Projectdoelstellingen en Succescriteria. </summary>
 
+<br>
+
 ###### Vraag 1
 ### Wat zijn de belangrijkste functies die je wilt zien in de Plant Identifier functie ? 
 
@@ -87,12 +89,17 @@ De Plant Identifier functionaliteit, moet in staat zijn om planten zo nauwkeurig
 
 ###### Antwoord 2
 De Plant Identifier functionaliteit, moet in staat zijn om na het identificeren van de plant, relevante informatie weer te geven, bijvoorbeeld de naam, lichtbehoeften, waterbehoeften, temperatuur behoeften, type bodem, tips.
+
+<br>
+
 </details>
 
 <br>
 
 <details>
 <summary> Gebruikers en Gebruiksscenario’s. </summary>
+
+<br>
 
 ###### Vraag 1
 ### Hoe zie je de interactie van gebruikers met de Plant Identifier functionaliteit ?
@@ -111,12 +118,16 @@ De Plant Identifier functionaliteit, identificeert de plant en zou relevante inf
 ###### Antwoord 1
 Voornamelijk buurtbewoners, schatting van mensen vanaf de 30 jaar oud, maar ook bijvoorbeeld door studenten rond de 20 jaar oud. 
 
+<br>
+
 </details>
 
 <br>
 
 <details>
 <summary> Ontwerp en inspiratie. </summary>
+
+<br>
 
 ###### Vraag 1
 ### Zijn er andere websites of apps met vergelijkbare functies die je bewondert of waarvan je wilt dat we ze als inspiratie gebruiken ?
@@ -132,6 +143,8 @@ Zijn wij volledig vrij in.
 ###### Antwoord 1
 Geen strikte richtlijnen, maar de huisstijlgids zal beschikbaar worden gesteld.
 
+<br>
+
 </details>
 
 <br>
@@ -139,22 +152,30 @@ Geen strikte richtlijnen, maar de huisstijlgids zal beschikbaar worden gesteld.
 <details>
 <summary> Huisstijl en Merkimago. </summary>
 
+<br>
+
 ###### Vraag 1
 ### Is er ruimte voor het introduceren van een nieuwe huisstijl of merkimago specifiek voor Plant Swap ?
 
 ###### Antwoord 1
 Er is ruimte voor het introduceren van een nieuwe huisstijl voor Plant Swap. Er zijn geen strikte richtlijnen, maar de huisstijlgids zal beschikbaar worden gesteld.
 
+<br>
+
 </details>
 
 <details>
 <summary> Technische Vereisten en Integratie. </summary>
+
+<br>
 
 ###### Vraag 1
 ### Hoe zie je de Plant Identifier functie integreren met de rest van de website ?
 
 ###### Antwoord 1
 De Plant Identifier functie moet geïntegreerd worden in de Plant Swap website. 
+
+<br>
 
 </details>
 
@@ -163,12 +184,15 @@ De Plant Identifier functie moet geïntegreerd worden in de Plant Swap website.
 <details>
 <summary> Toekomstige Ontwikkeling. </summary>
 
+<br>
+
 ###### Vraag 1
 ### Hoe verwacht je dat de Plant Identifier functie zal evolueren in de toekomst? Zijn er functies die je in de toekomst zou willen toevoegen?
 
-
 ###### Antwoord 1
 Het archiveren van alle verzamelde informatie over de planten door de jaren heen, zodat er een databank van planteninformatie in de toekomst kan worden gebruikt voor verdere ontwikkeling. 
+
+<br>
 
 </details>
 
@@ -176,6 +200,8 @@ Het archiveren van alle verzamelde informatie over de planten door de jaren heen
 
 <details>
 <summary> Tijdlijn en Communicatie. </summary>
+
+<br>
 
 ###### Vraag 1
 ### Wat is de deadline voor dit project? 
@@ -193,11 +219,12 @@ Eindpresentatie op 28 juni.
 ### Hoe zouden we Mariska het beste kunnen bereiken voor vragen of eventuele problemen ?
 
 ###### Antwoord 1
-Via de mail, m.j.gunsing@hva.nl
+Via de mail, 'm.j.gunsing@hva.nl'
 
 ###### Antwoord 2
 Telefonisch, +31 6 43 44 94 49
 
+<br>
 
 </details>
 
