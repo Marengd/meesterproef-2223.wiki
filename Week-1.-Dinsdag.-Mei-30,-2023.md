@@ -33,6 +33,17 @@ Vervolgens stelde ik vragen op die we aan onze opdrachtgever kunnen stellen tijd
 <br>
 <br>
 
+###### 'Briefing, op locatie bij de opdrachtgever'.
+### 'Briefing, op locatie bij de opdrachtgever'.
+De briefing met onze opdrachtgever was geslaagd en vormde tevens een prettige kennismaking. Ik ben van mening dat we enorm veel geluk hebben met Mariska van Gunsing als onze opdrachtgever. Het is duidelijk dat ze openstaat voor creatieve ideeën en ons graag de vrijheid geeft om te experimenteren zonder ons te beperken in de mogelijkheden.
+
+Ze toont veel enthousiasme over wat wij na vijf weken zullen opleveren. Haar enthousiasme werkt als een bron van motivatie en vergroot onze bereidheid om extra werk te leveren.
+
+Tijdens het stellen van de vragen heb ik haar antwoorden gedocumenteerd.
+
+<br>
+<br>
+
 
 
 
