@@ -5,6 +5,7 @@
 Vandaag had ik me aangemeld voor een 'Design Review' met een van de op ontwerp gerichte docenten van de 'Minor Web Design and Development', namelijk Vaslis van Gemert. Ik ging naar deze 'Design Review' met de vraag of hij mij kon adviseren over het integreren van de speelse huisstijl in een ontwerp dat op zichzelf erg modern en daardoor mogelijk wat saai is. Ik presenteerde alle schermen die ik tot nu toe had ontworpen en toonde daarnaast het prototype van de detailpagina. 
 
 De achtergrondkleur van de header van deze pagina verandert op basis van de kleur uit de afbeelding van de betreffende plant. Hierop haakte hij in.
+
 <br>
 
 ![...](https://placehold.co/1920x1080)
