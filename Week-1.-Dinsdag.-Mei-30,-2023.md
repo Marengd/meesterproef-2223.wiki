@@ -27,6 +27,43 @@ Ter voorbereiding op de briefing en het eerste kennismakingsgesprek met onze opd
 Vervolgens stelde ik vragen op die we aan onze opdrachtgever kunnen stellen tijdens de briefing. Een goede voorbereiding is immers het halve werk. Het is belangrijk om zo veel mogelijk inzicht te krijgen in de probleemstelling en doelstelling van onze opdrachtgever, zodat we de opdracht zo goed mogelijk kunnen uitvoeren.
 
 <br>
+
+###### Projectdoelstellingen en Succescriteria.
+- Wat zijn de belangrijkste functies die je wilt zien in de Plant Identifier functie ? 
+- Wat zijn specifieke doelstellingen of succescriteria definiëren voor deze functie ? 
+
+<br>
+
+###### Gebruikers en Gebruiksscenario's.
+- Hoe zie je de interactie van gebruikers met de Plant Identifier functionaliteit ?
+- Kun je ons meer vertellen over de gebruikers van deze functionaliteit? 
+- Zijn er andere websites of apps met vergelijkbare functies die je bewondert of waarvan je wilt dat we ze als inspiratie gebruiken?
+
+<br>
+
+###### Huisstijl en Merkimago.
+- Zijn er specifieke ontwerprichtlijnen of stijlgidsen die we moeten volgen bij het ontwerpen van deze functie?
+- Is er ruimte voor het introduceren van een nieuwe huisstijl of merkimago specifiek voor Plant Swap ?
+- Er is ruimte voor het introduceren van een nieuwe huisstijl voor Plant Swap. Er zijn geen strikte richtlijnen, maar de huisstijlgids zal beschikbaar worden gesteld.
+
+<br>
+
+###### Technische Vereisten en Integratie.
+- Hoe zie je de Plant Identifier functie integreren met de rest van de website?
+
+<br>
+
+###### Toekomstige Ontwikkeling.
+- Hoe verwacht je dat de Plant Identifier functie zal evolueren in de toekomst? Zijn er functies die je in de toekomst zou willen toevoegen?
+
+<br>
+
+###### Tijdlijn en Communicatie.
+
+- Wat is de deadline voor dit project? Zijn er belangrijke mijlpalen of deadlines die we moeten weten? 
+- Hoe zouden we Mariska het beste kunnen bereiken voor vragen of eventuele problemen?
+
+<br>
 <br>
 
 ###### 'Briefing, op locatie bij de opdrachtgever'.
