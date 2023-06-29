@@ -7,7 +7,6 @@ Vandaag hebben we opnieuw besloten om een teamoverleg te houden op de vierde ver
 Ik geloof dat ik te lang ben blijven steken in de implementatie van het kleurenpalet van Buurtcampus Oost en dat we misschien te kritisch zijn geweest op het ontwerp. Dit heeft ten koste kunnen gaan van de voortgang in de ontwikkeling.
 
 <br>
-
 <br>
 
 ###### 'Het opzetten van de presentatie voor onze opdrachtgever'.
