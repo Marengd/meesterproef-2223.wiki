@@ -11,7 +11,7 @@ Ik zou niet zeggen dat dit kwam omdat mijn werk beter was, maar vanwege de total
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Ontwerpen%20Combineren.jpg)
 
 <br>
 <br>

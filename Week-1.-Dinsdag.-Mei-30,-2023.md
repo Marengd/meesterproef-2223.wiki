@@ -17,7 +17,15 @@ Ter voorbereiding op de briefing en het eerste kennismakingsgesprek met onze opd
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Mail%20Briefing%201.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Mail%20Briefing%202.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Mail%20Briefing%203.jpg)
 
 <br>
 
@@ -239,7 +247,7 @@ Volgens het rooster van de 'meesterproef' zijn dit juist de dagen waarop we onze
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Mail%20Afloop%20Briefing%201.jpg)
 
 <br>
 <br>

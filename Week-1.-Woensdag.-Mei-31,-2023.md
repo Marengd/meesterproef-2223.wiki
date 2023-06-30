@@ -118,7 +118,7 @@ De dag werd afgesloten met een mail van Mariska, waarin ze terugkwam op een aant
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Mail%20Afloop%20Briefing%202.jpg)
 
 <br>
 <br>

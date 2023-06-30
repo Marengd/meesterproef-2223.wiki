@@ -15,10 +15,7 @@ Joost adviseerde ons dat, ondanks dat ons rooster afwijkt van het traditionele r
 ### 'Het opzetten van onze gezamenlijke werkruimte'.
 Na de 'weekly stand-up' met Joost zijn we begonnen met het inrichten van onze gezamenlijke werkruimte op Github en het opzetten van een projectbord.
 
-
-![...](https://placehold.co/1920x1080)
-
-
+<br>
 <br>
 
 ###### 'Een plan van aanpak'.
@@ -35,7 +32,7 @@ Hoewel we, in tegenstelling tot de andere teams, aanstaande vrijdag geen eerste 
 Waar mijn kwaliteiten liggen in het visueel ontwerpen, ben ik aan de slag gegaan met het ontwerpen van de schermen, die nodig zijn voor de eindgebruiker om een afbeelding toe te kunnen toevoegen, deze te identificeren en vanuit de resultaten door te navigeren naar een pagina, waar informatie over die specifieke plant te vinden is.
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Eerste%20Aanzet.jpg)
 
 <br>
 <br>
