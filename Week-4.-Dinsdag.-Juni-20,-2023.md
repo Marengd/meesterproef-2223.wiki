@@ -8,7 +8,7 @@ Na de 'design review' met Sanne 't Hooft, had ik gepland om aan de slag te gaan 
 
 ###### 'Teambespreking'.
 ### 'Teambespreking'.
-We hielden van tien tot twaalf uur een teambespreking. Stefan was vanuit de ontwikkeling begonnen met het uitwerken van passende velden voor bepaalde vragen. Hierdoor komt er niet op elke plek in het formulier een tekstveld te staan, maar kan de gebruiker bijvoorbeeld met druppels water de waterbehoefte van de plant aangeven in het aanmeldformulier.
+We hielden van tien tot twaalf uur een teambespreking, we zouden vandaag een stand- up hebben met onze projectcoach, alleen ging deze helaas niet door. Vandaar dat we hier een teambespreking van hebben gemaakt. Stefan was vanuit de ontwikkeling begonnen met het uitwerken van passende velden voor bepaalde vragen. Hierdoor komt er niet op elke plek in het formulier een tekstveld te staan, maar kan de gebruiker bijvoorbeeld met druppels water de waterbehoefte van de plant aangeven in het aanmeldformulier.
 
 Dave is begonnen met het overzicht van alle planten in de collectie. Hij stelde de vraag of er vanuit het ontwerp een concept kon komen voor dit overzicht en het filteren ervan.
 
