@@ -17,7 +17,7 @@ We konden ons goed vinden in deze feedback. Buurtcampus Oost heeft een speelse h
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%203.jpg)
 
 <br>
 <br>
@@ -29,4 +29,4 @@ Zoals gepland, heb ik na het overleg met mijn team de presentatie voor het einde
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Prototypes%20Verzonden.jpg)

@@ -25,17 +25,9 @@ Dit omvatte het overzicht van alle planten, de bijbehorende labels om visueel he
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Werken%20Voor%20Dave%201.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Werken%20voor%20Dave%202.jpg)
 

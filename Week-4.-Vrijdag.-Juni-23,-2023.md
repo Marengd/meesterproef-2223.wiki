@@ -13,7 +13,31 @@ Na met Stefan gezeten te hebben en de nieuwe componenten voor het formulier te h
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%201.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%202.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%203.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%204.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%205.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%206.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%203/Concept%203%20Slide%207.jpg)
 
 
 <br>

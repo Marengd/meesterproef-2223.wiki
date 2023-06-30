@@ -4,7 +4,7 @@ Zoals afgesproken zou onze opdrachtgever, Mariska, ons feedback via de mail geve
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Feedback%20Verzonden%20Prototypes.jpg)
 
 <br>
 <br>
@@ -25,31 +25,31 @@ Aangezien we dit speelse formulier graag willen voorleggen aan onze opdrachtgeve
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%201.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%202.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%203.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%204.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%205.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%206.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%207.jpg)
 
 <br>
 <br>

@@ -10,37 +10,31 @@ Ik koos ervoor om tijdens onze presentatie de speelse componenten voor het aanme
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%201.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%202.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%203.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%204.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%205.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%206.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
-
-
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Form%20Comp%207.jpg)
 
 <br>
 <br>
