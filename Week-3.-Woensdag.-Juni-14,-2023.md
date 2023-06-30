@@ -68,8 +68,7 @@ const Detailpage = ({ dictionary }) => {
   };
   return (
     <main className={styles.detailpage}>
-Expand All
-	@@ -20,6 +22,11 @@ const Detailpage = ({ dictionary }) => {
+    const Detailpage = ({ dictionary }) => {
         <DetailpageArticle title="Herkomst" content={data.origin} />
         <DetailpageArticle title="Moeilijkheidsgraad" content={data.difficulty} />
         <DetailpageArticle title="Beschrijving" content={data.description} />
@@ -185,8 +184,7 @@ const DetailpageHeaderImage = ({ data, onColorExtracted }) => {
             onColorExtracted(hex);
         };
     }, []);
-Expand All
-	@@ -26,11 +46,10 @@ const DetailpageHeaderImage = ({ data, onColorExtracted }) => {
+    const DetailpageHeaderImage = ({ data, onColorExtracted }) => {
         <figure className={styles.detailpageheaderimage}>
             <Image
                 ref={imgRef}
@@ -197,8 +195,7 @@ Expand All
             />
         </figure>
     );
-Expand All
-	@@ -43,4 +62,4 @@ function rgbToHex(rgb) {
+     function rgbToHex(rgb) {
     }).join('');
 }
 

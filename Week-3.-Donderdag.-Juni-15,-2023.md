@@ -44,8 +44,35 @@ Vanuit de feedback die Vasilis gaf op de achtergrondkleur van de header, die wor
 <br>
 
 
-``` BASH
-Code.
+``` js
+useEffect(() => {
+        const img = new window.Image();
+        img.src = imgRef.current.src;
+        img.crossOrigin = 'Anonymous';
+        img.onload = function() {
+            const colorThief = new ColorThief();
+            let colors = colorThief.getPalette(img, 5);  // Extract 5 dominant colors from image.
+
+            const nonGreenColors = colors.filter(rgb => !isGreen(rgb));  // Filter out the green color shades.
+
+            let colorToUse;
+            if (nonGreenColors.length > 0) {
+                // If there are non- green colors, use the most dominant one.
+                colorToUse = nonGreenColors[0];
+            } else if (colors.length > 1) {
+                // If all dominant colors are green, use the second most dominant color.
+                colorToUse = colors[1];
+            } else {
+                // If there's only one color and it's green, use it.
+                colorToUse = colors[0];
+            }
+
+            const hex = rgbToHex(colorToUse);
+            console.log(`Rgb value: ${colorToUse}`);
+            console.log(`Rgb value in hex: ${hex}`);
+            onColorExtracted(hex);
+        };
+    }, []);
 ```
 
 <br>
