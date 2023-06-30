@@ -32,3 +32,7 @@
 [Woensdag &nbsp;&nbsp; Juni 28, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Woensdag.-Juni-28,-2023) <br>
 [Donderdag &nbsp;&nbsp; Juni 29, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Donderdag.-Juni-29,-2023) <br>
 [Vrijdag &nbsp;&nbsp; Juni 30, 2023](https://github.com/Marengd/meesterproef-2223/wiki/Week-5.-Vrijdag.-Juni-30,-2023) <br>
+
+<br>
+
+[Reflectie op eigen niveau](https://github.com/Marengd/meesterproef-2223/wiki/Reflectie-op-eigen-niveau.) <br>
