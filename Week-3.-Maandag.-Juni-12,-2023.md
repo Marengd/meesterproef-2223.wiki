@@ -15,7 +15,7 @@ Nadat ik dit voorstel aan alle teamleden had voorgelegd, heb ik Mariska per mail
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Wijzigen%20Van%20Afspraak.jpg)
 
 <br>
 <br>
@@ -33,10 +33,6 @@ Code.
 <br>
 
 Elk component heeft een eigen SCSS- module, waarin de styling voor dat specifieke component is gedefinieerd. Volgens de BEM notatie die Stefan in alle voorgaande componenten heeft gehanteerd, ben ik aan de slag gegaan met het opmaken van de geschreven HTML in het formuliercomponent.
-
-<br>
-
-![...](https://placehold.co/1920x1080)
 
 <br>
 <br>

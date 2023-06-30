@@ -17,19 +17,35 @@ Het identificeren van een plant tot en met het selecteren van de plant die je wi
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Header.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%201.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%202.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%203.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%204.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%205.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%206.jpg)
+
+<br>
+
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%202/Concept%202%20Slide%207.jpg)
 
 <br>
 <br>

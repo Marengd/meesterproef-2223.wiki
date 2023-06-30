@@ -5,10 +5,6 @@
 Vandaag lag mijn focus opnieuw volledig op coderen. Na het voltooien van het formulier, ben ik begonnen met het opzetten van een dynamisch "tooltip" component. Dezelfde kennis die ik heb toegepast bij het dynamisch creëren van dit "tooltip" component, heb ik gebruikt om de componenten voor de detailpagina van de planten eveneens dynamisch op te zetten.
 
 <br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
 <br>
 
 ###### 'Het opzetten van het tooltip component'.

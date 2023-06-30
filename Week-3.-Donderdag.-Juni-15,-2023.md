@@ -8,7 +8,7 @@ De achtergrondkleur van de header van deze pagina verandert op basis van de kleu
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Header%20Alternatieven.jpg)
 
 <br>
 <br>

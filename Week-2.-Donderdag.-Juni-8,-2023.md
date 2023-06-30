@@ -30,7 +30,7 @@ Daarnaast zou ze navraag doen bij onze projectcoach over het verlenen van toegan
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Afspraken%20Na%20Presentatie%201.jpg)
 
 
 <br>
