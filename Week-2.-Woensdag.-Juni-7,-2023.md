@@ -10,40 +10,24 @@ Daartoe heb ik de volgende presentatie samengesteld.
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Header.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%201.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%202.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%203.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%204.jpg)
 
 <br>
 
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
-
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Concept%20Presentatie%201/Concept%201%20Slide%205.jpg)

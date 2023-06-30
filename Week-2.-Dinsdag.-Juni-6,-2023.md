@@ -8,7 +8,7 @@ Op basis van deze ontdekking ben ik begonnen met het ontwerpen van de schermen d
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Verder%20uitgewerkte%20Schermen.jpg)
 
 <br>
 <br>
@@ -19,7 +19,7 @@ Nadat iedereen zijn onderdeel voor de debriefing had aangeleverd, heb ik deze sa
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Reactie%20Debriefing.jpg)
 
 <br>
 <br>

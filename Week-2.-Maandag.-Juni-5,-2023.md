@@ -6,7 +6,7 @@ Vandaag hadden we om twaalf uur een tweede stand-up met onze projectcoach Joost 
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Ontwerpen%20Combineren.jpg)
 
 <br>
 <br>
@@ -17,7 +17,7 @@ Na onze stand- up met de projectcoach hielden we een team stand-up, waarin ieder
 
 <br>
 
-![...](https://placehold.co/1920x1080)
+![...](https://github.com/Marengd/meesterproef-2223/blob/main/docs/img/Productbiografie/Eerste%20Aanzet.jpg)
 
 <br>
 <br>
@@ -25,10 +25,6 @@ Na onze stand- up met de projectcoach hielden we een team stand-up, waarin ieder
 ###### 'Na onze teambespreking'.
 ### 'Na onze teambespreking'.
 Na onze team stand-up, die om drie uur was afgelopen, ben ik verder gegaan met het ontwerpen van de schermen die nodig zijn voor de gebruiker om een plant te identificeren.
-
-<br>
-
-![...](https://placehold.co/1920x1080)
 
 <br>
 <br>
