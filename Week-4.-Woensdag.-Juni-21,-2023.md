@@ -1,3 +1,12 @@
+###### 'Feedback ontvangen van onze opdrachtgever'.
+### 'Feedback ontvangen van onze opdrachtgever'.
+Zoals afgesproken zou onze opdrachtgever, Mariska, ons feedback via de mail geven omdat we de afspraak hebben verplaatst. Ze heeft zich aan deze afspraak gehouden en vandaag de feedback per mail verstuurd.
+
+<br>
+
+![...](https://placehold.co/1920x1080)
+
+<br>
 <br>
 
 ###### 'Toegekomen aan het verwerken van feedback'.
