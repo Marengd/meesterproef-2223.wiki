@@ -21,8 +21,4 @@ Ik zou niet zeggen dat dit kwam omdat mijn werk beter was, maar vanwege de total
 Vanuit dit punt heb ik afgesproken dat ik vandaag begin en maandag verderga. Ik zal de schermen uitwerken die nodig zijn voor de gebruiker om een plant te identificeren, deze plant aan te melden en te ruilen voor een andere plant.
 
 <br>
-
-![...](https://placehold.co/1920x1080)
-
-<br>
 <br>
