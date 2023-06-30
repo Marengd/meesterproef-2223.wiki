@@ -37,8 +37,8 @@ Op die manier kunnen we met bestaande data werken.
 
 <br>
 
-###### 'Feedback van een expert op onze code'.
-### 'Feedback van een expert op onze code'.
+###### 'Na de feedback van een expert'.
+### 'Na de feedback van een expert'.
 Vanuit de feedback die Vasilis gaf op de achtergrondkleur van de header, die wordt bepaald door de kleur van de bloem op de afbeelding, heb ik de functie verfijnd. Nu kan er bepaald worden dat, als de prominente kleur in de afbeelding groen is, er gezocht moet worden naar de meest prominente kleur na groen.
 
 <br>
