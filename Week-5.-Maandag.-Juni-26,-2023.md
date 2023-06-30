@@ -1,3 +1,1 @@
-STAND UHUP ME TJOOHOOST.
-
-10 HOOFDSTUKKEN UITGEWERKT VOOR DESIGN RATIONALE IN GROTE RICHTLIJNEN.
+✨ Samengevat, na een stand- up te hebben gehad met onze projectcoach, ben ik direct doorgegaan met het aanvullen van de design rationale aangezien de focus de afgelopen weken enkel heeft gelegen op design en development. ✨

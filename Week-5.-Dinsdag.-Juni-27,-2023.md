@@ -1,5 +1,1 @@
-16 HOOFDSTUKKEN DESIGN RATIONALE UITGEWERKT IN GROTE RICHTLIJNEN
-
-INCLUSIEF VISUELE ELEMENTEN.
-
-GEBELD MET TEAM HOE HET GAAT MET IEDEREEN, STEFAN GING WEER LOS. VAN 15:00 TOT 17:00
+✨ Samengevat, ik ben doorgegaan met het aanvullen van de design rationale aangezien de focus de afgelopen weken enkel heeft gelegen op design en development. ✨

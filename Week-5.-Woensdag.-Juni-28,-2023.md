@@ -1,6 +1,1 @@
-
-GROTE RICHTLIJNEN DESIGN RATIONALE VERVANGEN VOOR KLOPPENDE KOPPEN, TEKSTEN EN INVULLEN VAN EERSTE VISUELE ELEMENTEN.
-
-MEETING MET TEAM om 17:00 TOT 19:00
-
-NA 19:00 PRESENTATIE INELKAAR GEZET VOOR MARISKA.
+✨ Samengevat, ik ben doorgegaan met het aanvullen van de design rationale aangezien de focus de afgelopen weken enkel heeft gelegen op design en development. Daarnaast hebben we de eindpresentatie met onze opdrachtgever voorbereidt ✨
