@@ -9,8 +9,9 @@ Vandaag heb ik de kans gegrepen en ben ik begonnen met het schetsmatig uitwerken
 
 
 ###### 'Voorbereiden van de op een na laatste presentatie'.
-###### 'Voorbereiden van de op een na laatste presentatie'.
+### 'Voorbereiden van de op een na laatste presentatie'.
 Aangezien we dit speelse formulier graag willen voorleggen aan onze opdrachtgever Mariska, heb ik de schetsmatige uitwerking van een laag detail voorzien. Hierdoor wordt er minder van haar verbeeldingskracht gevraagd en kan ik duidelijk presenteren hoe wij deze speelse benadering voor het aanmeldformulier precies voor ogen hebben.
+
 <br>
 
 ![...](https://placehold.co/1920x1080)
