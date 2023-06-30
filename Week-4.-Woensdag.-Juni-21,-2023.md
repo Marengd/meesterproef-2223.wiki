@@ -1,3 +1,5 @@
+<br>
+
 ###### 'Toegekomen aan het verwerken van feedback'.
 ### 'Toegekomen aan het verwerken van feedback'.
 Vandaag had ik gepland om de hele dag te werken aan de feedback die Sanne 't Hooft ons afgelopen maandag op het ontwerp heeft gegeven. Zoals ik eerder al aangaf, konden we ons goed vinden in zijn feedback, maar vanwege andere taken was ik er de afgelopen dagen niet aan toegekomen om hieraan te werken. Tot vandaag.
